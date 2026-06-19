@@ -17,10 +17,11 @@ The system is optimized for deployment in electrically noisy industrial environm
 * **Sensing:** AS5048A 14-bit magnetic position sensor communicating via high-speed SPI (up to 10MHz).  
 * **Power Management:** Integrated AP63203WU 2A buck converter for stable 3.3V supply from 12V industrial rails.  
 * **Form Factor:** 4-layer stackup constrained strictly within a 50 mm × 50 mm footprint.
+* **RS485 Transeiver:** Selected SP3485EN for cost cutting it has 2kw ESD protection but increased it by adding TVS diode array.
 
 ## **`2. Firmware & Communication`**
 
-* **RTOS-Driven:** Architecture designed around **Free RTOS** (or equivalent prioritized tasking) to ensure deterministic 1 kHz encoder reads.  
+* **RTOS-Driven:** Architecture designed around **Free RTOS** (or equivalent prioritized tasking).  
 * **DMA Optimization:** Zero-CPU-load telemetry using dedicated DMA channels for SPI1 (RX) and UART3 (TX/RX).  
 * **Industrial Bus:** RS485 half-duplex communication via the SP3485EN transceiver, supporting data rates up to 10 Mbps.
 
@@ -32,7 +33,7 @@ The system is optimized for deployment in electrically noisy industrial environm
 
 # **`Repository Structure & Deliverables`**
 
-## **`🛠️ Hardware (/hardware)`**
+## **`Hardware (/hardware)`**
 
 Native KiCad V9.0 project files and manufacturing outputs.
 
@@ -43,7 +44,7 @@ Native KiCad V9.0 project files and manufacturing outputs.
 | **SVG Exports** | `/hardware/gerbers_svg` | Visual plots of the board layers. |
 | **BOM** | `/hardware/BOM/` | Detailed Bill of Materials for assembly. |
 
-## **`📄 Documentation (/docs)`**
+## **`Documentation (/docs)`**
 
 Comprehensive design justifications and operational procedures.
 
