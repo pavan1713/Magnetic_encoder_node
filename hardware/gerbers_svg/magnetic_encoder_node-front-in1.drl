@@ -1,0 +1,21 @@
+M48
+; DRILL file {KiCad 9.0.0-rc1} date 2026-06-19T07:13:40+0530
+; FORMAT={-:-/ absolute / inch / decimal}
+; #@! TF.CreationDate,2026-06-19T07:13:40+05:30
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,9.0.0-rc1
+; #@! TF.FileFunction,Plated,1,2,Blind
+FMAT,2
+INCH
+; #@! TA.AperFunction,Plated,Buried,ViaDrill
+T1C0.0118
+%
+G90
+G05
+T1
+X5.2717Y-4.8346
+X5.4528Y-4.378
+X5.7795Y-4.878
+X5.8504Y-5.3386
+X6.3819Y-4.7087
+X6.4764Y-4.9055
+M30
